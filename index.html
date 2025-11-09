@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>E-Learning Platform</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <h1 class="logo">LearnHub</h1>
+            <div class="nav-links">
+                <a href="#" class="nav-link active" data-page="home">Home</a>
+                <a href="#" class="nav-link" data-page="courses">My Courses</a>
+            </div>
+        </div>
+    </nav>
+
+    <main class="main-content">
+        <!-- Home Page -->
+        <div id="home-page" class="page active">
+            <div class="hero-section">
+                <h2>Welcome to LearnHub</h2>
+                <p>Discover and master new skills with our comprehensive courses</p>
+            </div>
+            
+            <div class="courses-section">
+                <h3>Available Courses</h3>
+                <div id="courses-grid" class="courses-grid">
+                    <!-- Courses will be dynamically loaded here -->
+                </div>
+            </div>
+        </div>
+
+        <!-- Course Detail Page -->
+        <div id="course-detail-page" class="page">
+            <div class="course-header">
+                <button id="back-btn" class="back-btn">← Back to Courses</button>
+                <h2 id="course-title"></h2>
+                <p id="course-description"></p>
+                <div class="course-progress">
+                    <div class="progress-bar">
+                        <div id="progress-fill" class="progress-fill"></div>
+                    </div>
+                    <span id="progress-text">0% Complete</span>
+                </div>
+            </div>
+            
+            <div class="lessons-section">
+                <h3>Course Lessons</h3>
+                <div id="lessons-list" class="lessons-list">
+                    <!-- Lessons will be dynamically loaded here -->
+                </div>
+            </div>
+        </div>
+
+        <!-- My Courses Page -->
+        <div id="courses-page" class="page">
+            <div class="page-header">
+                <h2>My Courses</h2>
+                <p>Track your learning progress</p>
+            </div>
+            
+            <div id="my-courses-grid" class="courses-grid">
+                <!-- Enrolled courses will be displayed here -->
+            </div>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
+const courses = [
+{id: 1, title: 'Introduction to JavaScript', description: 'Learn the basics of JavaScript for web development.', level: 'Beginner', duration: '5 hours',}
+{id: 2, title: 'Advanced React Hooks', description:'Master custom hooks and state managment.', level:'intermediate', duration:'8 hours'}
+{id: 3, title: 'python for Data science', description: 'Analyze data with pandas and Numpy.', level:'intermediate', duration:'4 hours'}
+{id: 4, title: CSS Grid Mastery', description:'build responsive layouts with modern CSS.', level: 'Beginner', duration: '4 hours'}
+];
+const courseEl = document.getElementById ('courses');
+container.innerHTML = '';// clear previous content
+const courseEl = document.createElement('div');
+courseEl.className = 'course card';
+courseEl.innerHTML = <h3>{AI for software enginieering}</h3>
+<p>{Explore the impact of AI on software development.}</p>
+<p><strong>Level:</strong>$Beginner<strong>Duration:</strong>$76 days</p>
+<button onclick="enroll($course.id)">Enroll Now</button>;
+container.appendChild(courseEl);
+function enroll(courseId){alert'Enrolled in course ID: ${courseId}} Redirecting to My courses page';
+renderCourses(courses);
